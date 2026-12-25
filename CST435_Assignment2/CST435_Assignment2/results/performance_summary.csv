@@ -1,0 +1,5 @@
+environment,config,workers,partitions,runs,mean_s,median_s,min_s,max_s,stdev_s,speedup_vs_sequential,efficiency_vs_sequential,speedup_vs_1_worker,efficiency_vs_1_worker
+container,hadoop,1,4,5,71.743893,70.191893,63.448230,88.313010,9.999706,0.001495,0.001495,1.000000,1.000000
+container,hadoop,2,4,5,62.872937,59.041521,49.945827,88.431662,15.207743,0.001706,0.000853,1.141093,0.570547
+container,hadoop,3,4,5,64.846118,65.410416,56.393891,69.763440,5.340006,0.001654,0.000551,1.106371,0.368790
+container,sequential,0,1,5,0.107230,0.104671,0.093883,0.127504,0.012324,,,,
