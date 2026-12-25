@@ -1,0 +1,15 @@
+Records: 395
+Execution time: 0.001014400 seconds
+-----------------------------------
+Records: 395
+Execution time: 0.001569000 seconds
+-----------------------------------
+Records: 395
+Execution time: 0.001121300 seconds
+-----------------------------------
+Records: 395
+Execution time: 0.001350900 seconds
+-----------------------------------
+Records: 395
+Execution time: 0.001010800 seconds
+-----------------------------------
